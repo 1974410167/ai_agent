@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run agent1.py (conda: ai-agent)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/agent1.py",
+            "python": "/Users/gehaoyuan/code/miniconda3/envs/ai-agent/bin/python",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
